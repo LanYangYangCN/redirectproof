@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://example.com/a"
+  },
+  "chain": [
+    {
+      "status": 302,
+      "location": "/b"
+    },
+    {
+      "status": 200
+    },
+    {
+      "status": 200
+    }
+  ]
+}

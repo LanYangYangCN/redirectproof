@@ -1,0 +1,95 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://example.com/h0"
+  },
+  "chain": [
+    {
+      "status": 302,
+      "location": "/h1"
+    },
+    {
+      "status": 302,
+      "location": "/h2"
+    },
+    {
+      "status": 302,
+      "location": "/h3"
+    },
+    {
+      "status": 302,
+      "location": "/h4"
+    },
+    {
+      "status": 302,
+      "location": "/h5"
+    },
+    {
+      "status": 302,
+      "location": "/h6"
+    },
+    {
+      "status": 302,
+      "location": "/h7"
+    },
+    {
+      "status": 302,
+      "location": "/h8"
+    },
+    {
+      "status": 302,
+      "location": "/h9"
+    },
+    {
+      "status": 302,
+      "location": "/h10"
+    },
+    {
+      "status": 302,
+      "location": "/h11"
+    },
+    {
+      "status": 302,
+      "location": "/h12"
+    },
+    {
+      "status": 302,
+      "location": "/h13"
+    },
+    {
+      "status": 302,
+      "location": "/h14"
+    },
+    {
+      "status": 302,
+      "location": "/h15"
+    },
+    {
+      "status": 302,
+      "location": "/h16"
+    },
+    {
+      "status": 302,
+      "location": "/h17"
+    },
+    {
+      "status": 302,
+      "location": "/h18"
+    },
+    {
+      "status": 302,
+      "location": "/h19"
+    },
+    {
+      "status": 302,
+      "location": "/h20"
+    },
+    {
+      "status": 302,
+      "location": "/h21"
+    },
+    {
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://example.com/a"
+  },
+  "chain": [
+    {
+      "status": 302,
+      "location": "ftp://files.example.com/a"
+    },
+    {
+      "status": 200
+    }
+  ]
+}

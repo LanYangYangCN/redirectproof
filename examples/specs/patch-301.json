@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "PATCH",
+    "url": "https://api.example.com/orders/9",
+    "headers": {
+      "authorization": "Bearer sk_live_1",
+      "content-type": "application/json"
+    },
+    "body": {
+      "kind": "text",
+      "text": "{\"amount\":120}"
+    }
+  },
+  "chain": [
+    {
+      "status": 301,
+      "location": "/orders/10"
+    },
+    {
+      "status": 200
+    }
+  ]
+}

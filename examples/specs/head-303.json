@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "HEAD",
+    "url": "https://example.com/health"
+  },
+  "chain": [
+    {
+      "status": 303,
+      "location": "/health/ready"
+    },
+    {
+      "status": 204
+    }
+  ]
+}

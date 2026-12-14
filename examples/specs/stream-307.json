@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://upload.example.com/blob",
+    "headers": {
+      "authorization": "Bearer sk_live_1"
+    },
+    "body": {
+      "kind": "stream"
+    }
+  },
+  "chain": [
+    {
+      "status": 307,
+      "location": "/blob/retry"
+    },
+    {
+      "status": 201
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.example.com/a"
+  },
+  "chain": [
+    {
+      "status": 302,
+      "location": "https://user:pass@cdn.example.com/a"
+    },
+    {
+      "status": 200
+    }
+  ]
+}
